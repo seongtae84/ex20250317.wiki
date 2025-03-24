@@ -1,3 +1,4 @@
+```c
 #include <stdio.h>
 int main()
 {
@@ -77,3 +78,4 @@ int main()
 //	scanf_s("%d", &n); //입력 함수
 //	printf("정수 : %d\n", n); // 
 //}
+```
